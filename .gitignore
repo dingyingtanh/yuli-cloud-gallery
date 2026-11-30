@@ -1,0 +1,17 @@
+# 本机服务配置、账号和联调数据。可提交模板使用 example 文件名。
+/yuli-cloud-gallery-server/src/main/resources/application*.yaml
+/yuli-cloud-gallery-server/src/main/resources/application*.yml
+/yuli-cloud-gallery-server/src/main/resources/application*.properties
+/yuli-cloud-gallery-server/httpTest/http-client.env.json
+/yuli-cloud-gallery-server/httpTest/http-client.private.env.json
+/yuli-cloud-gallery-server/httpTest/.idea/
+/yuli-cloud-gallery-server/httpTest/11.png
+/yuli-cloud-gallery-server/${project.build.directory}/
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
